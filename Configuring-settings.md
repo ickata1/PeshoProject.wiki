@@ -1,5 +1,5 @@
 ## Settings
-When running a `preset`, Preseter adds a small delay before executing each program which increases as the available memory decreases. If the memory usage reaches a certain treshold it won't execute the remaining programs.
+When running a `Preset`, Preseter adds a small delay before executing each program, which increases as the available memory decreases. If the memory usage reaches a certain treshold, it will not execute the remaining programs.
 
 The default values for these settings are as follows:
 * between 0 and 33% — 1 second

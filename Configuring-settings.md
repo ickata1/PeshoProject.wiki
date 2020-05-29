@@ -8,4 +8,4 @@ The default values for these settings are as follows:
 
 The process of changing these settings is simple.
 1. You can open the window to view and change the settings by selecting _Settings_ from the _Main Menu_.
-2.
+2. [[Images/Settings.png|alt=Settings]]

@@ -10,7 +10,7 @@ The default values for these settings are as follows:
 ## Changing the default settings
 The process of changing these settings is simple. You can open the window to view and change the settings by selecting _Settings_ from the _Main Menu_. In this window you can see the values for the three borders and the delay between each program in seconds.
 
-[[https://github.com/ickata1/PeshoProject/blob/master/Images/Settings.png]]
+[[https://github.com/ickata1/PeshoProject/blob/master/Images/Settings.png|alt=Settings]]
 
 If you do not want to have any delay between the execution of your programs you can simply set the delay values to 0.
 The last border also determines when the program stops executing files. You can set it to 100 to disable it.

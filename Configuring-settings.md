@@ -1,4 +1,4 @@
-When running a preset, Preseter adds a small delay before executing each program which increases as the available memory decreases. It will also stop, if the memory usage reaches a certain treshold it won't execute the remaining programs.
+When running a preset, Preseter adds a small delay before executing each program which increases as the available memory decreases. If the memory usage reaches a certain treshold it won't execute the remaining programs.
 
 The default values for these settings are as follows:
 * between 0 and 33% — 1 second
@@ -6,4 +6,5 @@ The default values for these settings are as follows:
 * between 66 and 95% — 3 seconds
 * above 95% — will not execute
 
-If these values are not useful they can be changed. First you
+The process of changing these settings is simple. 
+***

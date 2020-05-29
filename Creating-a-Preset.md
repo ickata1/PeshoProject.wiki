@@ -3,7 +3,7 @@ The process of generating a Preset starts with the `New Preset` button.
 
 ![](https://github.com/ickata1/PeshoProject/blob/master/Images/Create%20Preset.png)
 
-There you have to give it a name and a suitable description. After you have created your preset you must add some _Preset Settings_ to it. To do that, select it from the table in the `Main Menu` and click `Edit Preset`.
+There you have to give it a name and a suitable description. **Warning: The Name and Description of the `Preset` or the `Preset Setting` MUST not conatain ",","{","}","[" and "]" !** After you have created your preset you must add some _Preset Settings_ to it. To do that, select it from the table in the `Main Menu` and click `Edit Preset`.
 
 ![](https://github.com/ickata1/PeshoProject/blob/master/Images/Edit%20Preset.png)
 

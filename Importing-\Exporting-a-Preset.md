@@ -1,6 +1,5 @@
 ## Introduction
-If you wish to share(or create backups of) created presets, you can head into the `Import/Export` tab under `Preset Settings` button in the Main Menu. Once clicking the button, you will be greeted to this window.
-![](https://github.com/ickata1/PeshoProject/blob/master/Images/ImportExport%20Window.png)
+If you wish to share(or create backups of) created presets, you can head into the `Import/Export` tab under `Preset Settings` button in the Main Menu. Once clicking the button, you will be greeted to this window.[[https://github.com/ickata1/PeshoProject/blob/master/Images/ImportExport%20Window.png]]
 
 ***
 

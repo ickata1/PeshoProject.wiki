@@ -6,9 +6,8 @@ The default values for these settings are as follows:
 * between 66 and 95% — 3 seconds
 * above 95% — will not execute
 
-The process of changing these settings is simple. You can open the window to view and change the settings by selecting _Settings_ from the _Main Menu_.
+The process of changing these settings is simple. You can open the window to view and change the settings by selecting _Settings_ from the _Main Menu_. In this window you can see the values for the three borders and the delay between each program in seconds.
 
-In this window you can see the values for the three borders and the delay between each program in seconds.
 [[https://github.com/ickata1/PeshoProject/blob/master/Images/Settings.png]]
 
 If you do not want to have any delay between the execution of your programs you can simply set the delay values to 0.

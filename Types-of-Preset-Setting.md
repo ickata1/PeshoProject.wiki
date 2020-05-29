@@ -1,5 +1,5 @@
 ## Preset Settings Type
-There are currently 3 types of _Preset Settings_ in Preseter.
+There are currently 3 types of _Preset Settings_ in Presetter.
 
 [[https://github.com/ickata1/PeshoProject/blob/master/Images/Preset%20type.png]]
 

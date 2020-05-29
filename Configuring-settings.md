@@ -6,5 +6,6 @@ The default values for these settings are as follows:
 * between 66 and 95% — 3 seconds
 * above 95% — will not execute
 
-The process of changing these settings is simple. 
-***
+The process of changing these settings is simple.
+1. You can open the window to view and change the settings by selecting _Settings_ from the _Main Menu_.
+2.
